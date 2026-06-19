@@ -1,0 +1,9 @@
+name: astrbot_plugin_tavily_loadbalance
+display_name: Tavily Load Balance
+desc: 更稳的 Tavily Web Search 函数工具，支持多 Key 轮询、failover 和 432 额度冷却。
+short_desc: Tavily 多 Key 负载均衡搜索工具。
+version: v1.0.0
+author: AlanBacker
+repo: https://github.com/AlanBacker/astrbot_plugin_tavily_loadbalance
+license: MIT
+astrbot_version: ">=4.5.1"

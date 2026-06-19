@@ -1,0 +1,46 @@
+{
+  "tavily_keys": {
+    "description": "Tavily API Keys",
+    "type": "list",
+    "default": [],
+    "hint": "填写多个 Tavily Key。插件会按 round-robin 选择健康 Key，并在 432/429 等失败时自动切换。"
+  },
+  "max_results": {
+    "description": "默认搜索结果数量",
+    "type": "int",
+    "default": 7,
+    "hint": "当工具调用没有传入 max_results 时使用。"
+  },
+  "search_depth": {
+    "description": "默认搜索深度",
+    "type": "string",
+    "default": "basic",
+    "options": ["basic", "advanced"],
+    "hint": "保持与 AstrBot 原版 Tavily 工具一致，支持 basic / advanced。"
+  },
+  "cooldown_seconds": {
+    "description": "普通失败冷却秒数",
+    "type": "int",
+    "default": 300,
+    "hint": "401、403、429、433、5xx、网络错误等会让当前 Key 进入该冷却。"
+  },
+  "quota_cooldown_seconds": {
+    "description": "额度耗尽冷却秒数",
+    "type": "int",
+    "default": 86400,
+    "hint": "Tavily 返回 432 时认为该 Key 额度耗尽，默认冷却 1 天。"
+  },
+  "request_timeout": {
+    "description": "请求超时秒数",
+    "type": "int",
+    "default": 30,
+    "hint": "单次 Tavily HTTP 请求的总超时时间。"
+  },
+  "include_favicon": {
+    "description": "搜索结果包含 favicon",
+    "type": "bool",
+    "default": true,
+    "hint": "开启后会向 Tavily 请求 favicon，并缓存到 AstrBot 临时缓存，行为接近原版 Tavily 搜索。"
+  }
+}
+
